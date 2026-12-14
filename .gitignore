@@ -1,0 +1,4 @@
+*.vcd
+*.vvp
+fifo_sim
+*.out
